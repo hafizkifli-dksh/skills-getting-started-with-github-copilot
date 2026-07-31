@@ -5,7 +5,6 @@ from src.app import app
 
 client = TestClient(app)
 
-
 def test_signup_adds_participant_to_activity():
     activity_name = "Chess Club"
     email = "newstudent@example.com"
